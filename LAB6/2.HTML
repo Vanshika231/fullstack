@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="val" type="text" placeholder="Enter value">
+<button onclick="calc()">Calculate</button>
+<p id="relu"></p>
+<p id="sigmoid"></p>
+
+<script>
+function calc(){
+let x=parseFloat(document.getElementById("val").value);
+if(isNaN(x)){
+document.getElementById("relu").innerText="Invalid input";
+document.getElementById("sigmoid").innerText="";
+}else{
+let relu=x>0?x:0;
+let sigmoid=1/(1+Math.pow(Math.E,-x));
+document.getElementById("relu").innerText="ReLU: "+relu;
+document.getElementById("sigmoid").innerText="Sigmoid: "+sigmoid;
+}
+}
+</script>
+</body>
+</html>

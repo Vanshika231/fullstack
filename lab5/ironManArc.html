@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Animated Progress Bar</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .bar {
+      width: 300px;
+      height: 25px;
+      background: radial-gradient(circle, #7eeca3f1, #bbb);
+      border-radius: 20px;
+      margin: 40px auto;
+     
+    }
+
+    .fill {
+      height: 100%;
+      width: 0;
+      border-radius: 20px;
+      background: linear-gradient(to right, pink, rgb(238, 39, 238), rgb(97, 2, 89), black);
+      animation: load 3s ease forwards infinite;
+    }
+
+    @keyframes load {
+      from {
+        width: 0%;
+      }
+      to {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Animated Progress Bar</h2>
+
+  <div class="bar">
+    <div class="fill"></div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading Spinner</title>
+    <style>
+        body{
+            text-align:center;
+            font-family:Arial;
+        }
+
+        .spinner{
+            width:60px;
+            height:60px;
+            border:6px solid rgb(22, 1, 1);
+            border-top:6px solid rgb(253, 9, 111);
+            border-radius:50%;
+            margin:150px auto;
+            animation:spin 1s linear infinite;
+        }
+
+        @keyframes spin{
+            100%{transform:rotate(360deg);}
+        }
+    </style>
+</head>
+<body>
+
+<h2>Loading Spinner</h2>
+<div class="spinner"></div>
+
+</body>
+</html>

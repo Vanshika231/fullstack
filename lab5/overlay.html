@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gradient</title>
+  <style>
+
+  
+    body {
+      margin: 0;
+      font-family: Arial;
+      background:#fad0c4;
+      color: white;
+      text-align: center;
+       display: flex;
+       flex-direction: column;
+    }
+
+    .hero {
+      height: 50vh;
+      width:50vw;
+      background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFuZHNjYXBlJTIwZGF5fGVufDB8fDB8fHww&w=1000&q=80");
+      background-size: cover;
+      display:flex;
+      margin:0 auto;
+      justify-content: center;
+      align-items: center;
+    }
+
+
+    .card {
+      width: 250px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      background: radial-gradient(circle, #fad0c4, #ec1a21);
+
+      border: 2px black solid;
+      color:black;
+      
+     
+    }
+
+   
+    .loader {
+      width: 60px;
+      height: 60px;
+      margin: 20px auto;
+      border-radius: 50%;
+      background: conic-gradient(red, yellow, green, blue, red);
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .box {
+      height: 150px;
+      margin: 20px;
+      border-radius: 15px;
+      background:
+        linear-gradient(to right, #0f1ef5, #38f9d7),
+        radial-gradient(circle, rgba(255,255,255,0.3), transparent);
+      display: flex;
+      
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      
+
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <div class="hero">
+    <h1>Website</h1>
+  </div>
+
+
+  <div class="card">
+    Radial Gradient Card
+  </div>
+
+  <div class="loader"></div>
+  <div class="box">Linear Gradient</div>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="prob" type="text" placeholder="Enter value (0-1)">
+<button onclick="check()">Check</button>
+<p id="result"></p>
+
+<script>
+function check(){
+let prob=parseFloat(document.getElementById("prob").value);
+if(isNaN(prob)||prob<0||prob>1){
+document.getElementById("result").innerText="Invalid input";
+}else{
+if(prob>=0.8){
+document.getElementById("result").innerText="High Confidence";
+}else if(prob>=0.5){
+document.getElementById("result").innerText="Moderate Confidence";
+}else{
+document.getElementById("result").innerText="Low Confidence";
+}
+}
+}
+</script>
+</body>
+</html>

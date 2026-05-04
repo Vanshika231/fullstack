@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+}
+
+.box {
+  width: 160px;
+  height: 70px;
+  color: white;
+  font: bold 28px Arial;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  background:rgba(255, 0, 255, 0.8);
+
+  animation: move 6s linear infinite;
+}
+
+@keyframes move {
+  0%   { transform: translate(0,0)  rotate(0); }
+  50%  { transform:  translate(80vw,90vh) rotate(180deg); }
+  100% { transform:  translate(0,0) rotate(360deg) ; }
+}

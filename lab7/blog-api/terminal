@@ -1,0 +1,14 @@
+Invoke-RestMethod -Uri "http://localhost:3000/posts" `
+-Method POST `
+-Headers @{ "Content-Type" = "application/json" } `
+-Body '{"title":"Blog","content":"Hello","author":"Me"}'
+
+
+
+Invoke-RestMethod -Uri "http://localhost:3000/posts/2" `
+-Method PUT `
+-Headers @{ "Content-Type" = "application/json" } `
+-Body '{"title":"Updated Blog","content":"Updated content","author":"Vanshika"}'
+
+
+Invoke-RestMethod -Uri "http://localhost:3000/posts/1" -Method DELETE

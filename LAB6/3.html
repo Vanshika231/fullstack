@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="val" type="text" placeholder="Enter value">
+<button onclick="run()">Run</button>
+<p id="output"></p>
+
+<script>
+function run(){
+let x=parseFloat(document.getElementById("val").value);
+if(isNaN(x)){
+document.getElementById("output").innerText="Invalid input";
+}else{
+let relu=x>0?x:0;
+let sigmoid=1/(1+Math.pow(Math.E,-x));
+let conf="";
+if(sigmoid>=0.8){
+conf="High Confidence";
+}else if(sigmoid>=0.5){
+conf="Moderate Confidence";
+}else{
+conf="Low Confidence";
+}
+document.getElementById("output").innerText="ReLU: "+relu+" | Sigmoid: "+sigmoid.toFixed(4)+" | "+conf;
+}
+}
+</script>
+</body>
+</html>
